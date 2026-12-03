@@ -1,0 +1,9 @@
+{
+  "id": "paseo-pane-tweaks",
+  "name": "Pane Tweaks",
+  "description": "Terminal padding, active pane highlight, and inactive pane dimming for split workspaces.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.19.0"
+  }
+}
